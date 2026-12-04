@@ -14,8 +14,8 @@
 
 <!-- Profile badges -->
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sreejobtrails&label=Profile%20Views&color=0e4429&style=flat" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/sreejobtrails?label=Followers&style=social" alt="Followers" />
+  <img src="https://komarev.com/ghpvc/?username=bsree432&label=Profile%20Views&color=0e4429&style=flat" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/bsree432?label=Followers&style=social" alt="Followers" />
   <img src="https://img.shields.io/badge/Defects%20Resolved-100%2B-2ea44f?style=flat" alt="Defects resolved" />
 </p>
 
@@ -29,7 +29,7 @@ I'm **Sreekanth Balireddi**, a **QA Engineer** with **1 year of experience** at 
 - 📊 **Data & Analytics** — SQL validation across **Snowflake**, **Oracle OBIEE/OAS**, ETL flows, and Oracle Analytics dashboards
 - ✅ **Quality** — Regression, smoke, and functional testing; **100+ production defects** managed via JIRA
 - 🎓 **MCA** — Master of Computer Applications, KMMITS Tirupathi (77%)
-- 📫 **Connect** — [Email](mailto:sreejobtrails@gmail.com) 
+- 📫 **Connect** — [Email](mailto:bsreekanth432@gmail.com) 
 
 ---
 
@@ -78,12 +78,12 @@ I'm **Sreekanth Balireddi**, a **QA Engineer** with **1 year of experience** at 
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sreejobtrails&show_icons=true&theme=algolia&hide_border=true&count_private=true" alt="GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sreejobtrails&layout=compact&theme=algolia&hide_border=true" alt="Top languages" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=bsree432&show_icons=true&theme=algolia&hide_border=true&count_private=true" alt="GitHub stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bsree432&layout=compact&theme=algolia&hide_border=true" alt="Top languages" height="165" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sreejobtrails&theme=algolia&hide_border=true" alt="GitHub streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=bsree432&theme=algolia&hide_border=true" alt="GitHub streak" />
 </p>
 
 ---
@@ -92,9 +92,9 @@ I'm **Sreekanth Balireddi**, a **QA Engineer** with **1 year of experience** at 
 
 | Project | Description |
 |--------|-------------|
-| [Anaytics Dashboard CRUD Operations](https://github.com/sreejobtrails/Xactly-Anaytics-Dashboard-CRUD-Operations) | **Automated Analytics Dashboard Testing Framework** — Java, TestNG, Maven; E2E CRUD validation, modular framework design, XML-based TestNG suites, shell scripts for env setup |
-| [Sreekanth-MCA-Project](https://github.com/sreejobtrails/MCA-Project) | MCA academic project |
-| [Front-end-Project](https://github.com/sreejobtrails/Front-end-Project) | Front-end development work |
+| [Anaytics Dashboard CRUD Operations](https://github.com/bsree432/Xactly-Anaytics-Dashboard-CRUD-Operations) | **Automated Analytics Dashboard Testing Framework** — Java, TestNG, Maven; E2E CRUD validation, modular framework design, XML-based TestNG suites, shell scripts for env setup |
+| [Sreekanth-MCA-Project](https://github.com/bsree432/MCA-Project) | MCA academic project |
+| [Front-end-Project](https://github.com/bsree432/Front-end-Project) | Front-end development work |
 
 ---
 
