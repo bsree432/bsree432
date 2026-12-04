@@ -9,7 +9,7 @@
 
 <p align="center">
   📍 Bangalore, Karnataka &nbsp;·&nbsp;
-  <a href="mailto:bsreekanth432@gmail.com">sreejobtrails@gmail.com</a>
+  <a href="mailto:bsreekanth432@gmail.com">bsreekanth432@gmail.com</a>
 </p>
 
 <!-- Profile badges -->
